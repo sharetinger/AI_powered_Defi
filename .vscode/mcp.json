@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "example": {
+      "command": "npx",
+      "args": ["-y", "some-mcp-server"],
+      "env": {}
+    }
+  }
+}
